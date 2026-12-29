@@ -184,6 +184,12 @@ const ProjectDetail = () => {
               {title}
             </h1>
 
+            {project.academic && (
+              <p className="-mt-3 mb-8 text-sm" style={{ opacity: 0.75 }}>
+                {t("project.academic")}
+              </p>
+            )}
+
             {project.award && (
               <p
                 className="inline-flex items-center gap-3 mb-8 text-xs uppercase tracking-[2px]"

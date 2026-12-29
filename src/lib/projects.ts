@@ -59,6 +59,8 @@ export interface Project {
   period?: Localized;
   /** Institution, client or context, e.g. "UIC Barcelona". */
   context?: Localized;
+  /** University coursework (not commissioned by the brand): shows an "Academic project" label. */
+  academic?: boolean;
   description?: Localized | Localized[];
   /** Maroa's role in the project. */
   role?: Localized;
@@ -91,6 +93,7 @@ export const projects: Project[] = [
     year: "2025",
     period: "2025",
     context: { en: "UIC Barcelona · Final Degree Project", es: "UIC Barcelona · Trabajo de Fin de Grado" },
+    academic: true,
     accent: "#c4006c",
     description: [
       {
@@ -182,6 +185,7 @@ export const projects: Project[] = [
     year: "2025",
     period: { en: "Jan – May 2025", es: "Ene – May 2025" },
     context: "UIC Barcelona · Workshop en la Red",
+    academic: true,
     description: [
       {
         en: "In the course Workshop en la Red, we created the TikTok account @sabesdepubli. We were five girls excited to talk about advertising in a fun, relatable way with pop culture references. Our goal was to reach both people in the industry, with humour, fresh insights and the occasional meme, and those outside of it, sharing curiosities and general knowledge about the world of advertising.",
@@ -214,6 +218,7 @@ export const projects: Project[] = [
     year: "2024",
     period: "Oct 2024",
     context: { en: "UIC Barcelona · Advertising Creativity", es: "UIC Barcelona · Creatividad Publicitaria" },
+    academic: true,
     description: [
       {
         en: "In October 2024, during my Advertising Creativity course in the third year of Advertising and Public Relations, we faced an exciting challenge: creating a radio ad for Tinder. The brief required us to target an audience between 25 and 35 years old, with the goal of encouraging them to download the app.",
@@ -237,6 +242,7 @@ export const projects: Project[] = [
     year: "2024",
     period: { en: "Feb – May 2024", es: "Feb – May 2024" },
     context: { en: "UIC Barcelona · Graphic Design", es: "UIC Barcelona · Diseño Gráfico" },
+    academic: true,
     description: [
       {
         en: "These three campaigns were born in the Graphic Design course, but also from my way of understanding visual communication. Through conceptual analogies, compositions guided by lines of force and visual metaphors, I represented brand values for Orbit, Lindt and Neutrogena.",
@@ -294,6 +300,7 @@ export const projects: Project[] = [
     year: "2023",
     period: { en: "Sep – Dec 2023", es: "Sep – Dic 2023" },
     context: { en: "UIC Barcelona · Advertising Language", es: "UIC Barcelona · Lenguaje Publicitario" },
+    academic: true,
     description: [
       {
         en: "In September 2023, as part of my Advertising Language course in the second year of Advertising and Public Relations, we took on an exciting challenge: creating a campaign to capture the attention of a young audience for Banco Sabadell.",

@@ -58,6 +58,11 @@ function ProjectCard({ project }: { project: Project }) {
         {L(project.category)}
         {project.year ? ` · ${project.year}` : ""}
       </p>
+      {project.academic && (
+        <p className="mt-1 text-xs" style={{ opacity: 0.7 }}>
+          {t("project.academic")}
+        </p>
+      )}
     </div>
   );
 

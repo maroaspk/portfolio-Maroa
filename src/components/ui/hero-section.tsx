@@ -26,18 +26,20 @@ interface HeroImage {
   parallax: number | null;
   /** true = moves WITH grid direction at keyframe 0, false = moves OPPOSITE */
   parallaxPositive: boolean;
+  /** Sits behind the text on phones and portrait tablets, so it only shows from 1024px. */
+  desktopOnly?: boolean;
 }
 
 /** Hero collage — 12 images from Maroa's projects (files in /public/projects). */
 const HERO_PHOTOS: string[] = [
   "/projects/health-day-1.jpg",
   "/projects/banco-sabadell-1.jpg",
-  "/projects/lindt.jpg",
+  "/projects/health-day-3.jpg",
   "/projects/health-day-2.jpg",
   "/projects/neutrogena.jpg",
   "/projects/banco-sabadell-2.jpg",
   "/projects/orbit.jpg",
-  "/projects/health-day-3.jpg",
+  "/projects/lindt.jpg",
   "/projects/sabesdepubli.jpg",
   "/projects/banco-sabadell-3.jpg",
   "/projects/misako/misako-poster.jpg",
@@ -49,10 +51,10 @@ const IMAGES: HeroImage[] = [
   { id: 2, w: 705, h: 489, top: "7.1vw", left: "-6.8vw", parallax: null, parallaxPositive: true },
   { id: 3, w: 523, h: 781, top: "-7vw", left: "2vw", parallax: 2, parallaxPositive: false },
   { id: 4, w: 523, h: 784, top: "4.2vw", left: "-2.1vw", parallax: null, parallaxPositive: true },
-  { id: 5, w: 523, h: 784, top: "-8.7vw", left: "-2.1vw", parallax: 4, parallaxPositive: true },
-  { id: 6, w: 507, h: 761, top: "9.2vw", left: "-4.3vw", parallax: 2, parallaxPositive: true },
-  { id: 7, w: 451, h: 676, top: "-11.1vw", left: "10.4vw", parallax: 2, parallaxPositive: true },
-  { id: 8, w: 375, h: 563, top: "-3.7vw", left: "13.2vw", parallax: 5, parallaxPositive: true },
+  { id: 5, w: 523, h: 784, top: "-8.7vw", left: "-7vw", parallax: 4, parallaxPositive: true },
+  { id: 6, w: 507, h: 761, top: "9.2vw", left: "-15vw", parallax: 2, parallaxPositive: true, desktopOnly: true },
+  { id: 7, w: 451, h: 676, top: "-11.1vw", left: "26vw", parallax: 2, parallaxPositive: true, desktopOnly: true },
+  { id: 8, w: 375, h: 563, top: "-3.7vw", left: "21vw", parallax: 5, parallaxPositive: true },
   { id: 9, w: 523, h: 784, top: "-9vw", left: "-10.6vw", parallax: null, parallaxPositive: true },
   { id: 10, w: 422, h: 632, top: "7.1vw", left: "1.8vw", parallax: 2, parallaxPositive: false },
   { id: 11, w: 523, h: 370, top: "-8.2vw", left: "0.7vw", parallax: 3, parallaxPositive: true },
@@ -434,7 +436,7 @@ export function HeroSection({ gridInView = false }: { gridInView?: boolean }) {
                   <div
                     key={img.id}
                     ref={setImgRef(img.id)}
-                    className="will-change-transform"
+                    className={`will-change-transform ${img.desktopOnly ? "invisible lg:visible" : ""}`}
                     style={{ transform: "translate3d(0,0,0)" }}
                   >
                     <HeroImage

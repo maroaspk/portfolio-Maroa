@@ -53,7 +53,7 @@ export const certificates: Certificate[] = [
     image: "/certificates/storytelling-digital-marketing.jpg",
   },
   {
-    title: "C1 Advanced",
+    title: "C1 Advanced · Grade A",
     issuer: "Cambridge English",
   },
   {

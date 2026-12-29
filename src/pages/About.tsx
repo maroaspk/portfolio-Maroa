@@ -29,12 +29,15 @@ function Entry({
   meta,
   description,
   highlights,
+  bullets,
 }: {
   title?: string;
   subtitle?: string;
   meta?: string;
   description?: string;
   highlights?: string[];
+  /** Full sentences, one per line (highlights are short items in two columns). */
+  bullets?: string[];
 }) {
   return (
     <div className="grid grid-cols-1 sm:grid-cols-[1fr_auto] gap-1 sm:gap-8 py-5 first:pt-0 last:pb-0">
@@ -51,6 +54,13 @@ function Entry({
           <p className="text-sm leading-relaxed mt-3" style={{ maxWidth: 520 }}>
             {description}
           </p>
+        )}
+        {bullets && bullets.length > 0 && (
+          <ul className="mt-3 flex flex-col gap-2 text-sm leading-relaxed list-disc pl-4" style={{ maxWidth: 520 }}>
+            {bullets.map((b) => (
+              <li key={b}>{b}</li>
+            ))}
+          </ul>
         )}
         {highlights && highlights.length > 0 && (
           <ul className="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-1 text-sm leading-relaxed" style={{ maxWidth: 520 }}>
@@ -133,6 +143,7 @@ const About = () => {
                 subtitle={[L(e.company), L(e.location)].filter(Boolean).join(" · ") || undefined}
                 meta={L(e.period)}
                 description={L(e.description)}
+                bullets={e.highlights?.map((h) => L(h) ?? "")}
               />
             ))}
           </div>
@@ -175,11 +186,11 @@ const About = () => {
             {profile.languages.map((l, i) => (
               <li
                 key={i}
-                className="flex items-baseline justify-between py-4 text-sm"
+                className="flex items-baseline justify-between gap-6 py-4 text-sm"
                 style={{ borderTop: i === 0 ? "none" : "1px solid var(--hero-border)" }}
               >
                 <span style={{ color: "var(--hero-dark)" }}>{L(l.name)}</span>
-                <span className="text-xs uppercase tracking-[2px]" style={{ opacity: 0.55 }}>
+                <span className="text-xs uppercase tracking-[2px] text-right" style={{ opacity: 0.55 }}>
                   {L(l.level)}
                 </span>
               </li>

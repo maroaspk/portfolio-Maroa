@@ -54,6 +54,7 @@ const UI = {
     en: "A selection of work in branding, advertising, content and social media, developed during my degree in Advertising and Public Relations. This section keeps growing.",
     es: "Una selección de trabajos de branding, publicidad, contenidos y redes sociales realizados durante el grado en Publicidad y Relaciones Públicas. Esta sección sigue creciendo.",
   },
+  "project.academic": { en: "Academic project", es: "Proyecto académico" },
   "project.awarded": { en: "Awarded", es: "Premiado" },
   "project.viewCertificate": { en: "View certificate", es: "Ver certificado" },
   "project.selectBrand": { en: "Select a brand", es: "Elige una marca" },
@@ -100,8 +101,8 @@ const UI = {
   "contact.eyebrow": { en: "Contact", es: "Contacto" },
   "contact.title": { en: "Get in touch", es: "Escríbeme" },
   "contact.intro": {
-    en: "Open to collaborations in communication, public relations, brand strategy, content and events. Drop me a line and I'll get back to you.",
-    es: "Abierta a colaboraciones en comunicación, relaciones públicas, estrategia de marca, contenidos y eventos. Cuéntame qué tienes en mente y te respondo.",
+    en: "I'm looking for my next role in communication, brand partnerships or influencer marketing. Tell me what you have in mind and I'll get back to you.",
+    es: "Busco mi próximo puesto en comunicación, brand partnerships o marketing de influencers. Cuéntame qué tienes en mente y te respondo.",
   },
   "contact.email": { en: "Email", es: "Email" },
   "contact.linkedin": { en: "LinkedIn", es: "LinkedIn" },
