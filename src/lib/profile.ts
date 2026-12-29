@@ -47,12 +47,12 @@ export const profile = {
   initials: "M.G.R.",
   tagline: {
     en: "Communication Strategist · Content, Influencers, PR & Events",
-    es: "Estratega de comunicación · Contenido, influencers, PR y eventos",
+    es: "Estratega de comunicación · Contenido, influencers, RRPP y eventos",
   } as Localized,
   /** One short line under the tagline in the hero. Keep it brief. */
   heroLine: {
-    en: "I like ideas that make it out of the deck and into real life.",
-    es: "Me gustan las ideas que salen del PowerPoint y acaban pasando de verdad.",
+    en: "I plan the strategy, create the content and help run the event.",
+    es: "Pienso la estrategia, creo el contenido y ayudo a montar el evento.",
   } as Localized,
 
   /** Portrait for the About page (file in /public/media). Set to undefined to show a placeholder. */
