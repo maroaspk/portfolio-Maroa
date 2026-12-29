@@ -359,13 +359,18 @@ export function HeroSection({ gridInView = false }: { gridInView?: boolean }) {
                   fontFamily: "'Host Grotesk', sans-serif",
                 }}
               >
-                {L(profile.tagline)}
+                {/* Each part of the tagline ("role · specialities") goes on its own line */}
+                {L(profile.tagline)?.split(" · ").map((part) => (
+                  <span key={part} className="block text-balance">
+                    {part}
+                  </span>
+                ))}
               </h5>
 
               {/* One-line intro */}
               {profile.heroLine && (
                 <p
-                  className="mb-[26px] md:mb-[30px] lg:mb-[36px] -mt-[10px] md:-mt-[12px] max-w-[390px] md:max-w-[450px] text-[15px] md:text-[16px] leading-[160%]"
+                  className="mb-[26px] md:mb-[30px] lg:mb-[36px] -mt-[10px] md:-mt-[12px] max-w-[390px] md:max-w-[450px] text-[15px] md:text-[16px] leading-[160%] text-balance"
                   style={{ color: "var(--hero-paragraphs)", fontFamily: "'Host Grotesk', sans-serif" }}
                 >
                   {L(profile.heroLine)}

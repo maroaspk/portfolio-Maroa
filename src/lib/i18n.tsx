@@ -27,7 +27,7 @@ const UI = {
   "nav.language": { en: "Language", es: "Idioma" },
 
   // Hero
-  "hero.cta": { en: "Let's connect", es: "Hablemos" },
+  "hero.cta": { en: "Get in touch", es: "Escríbeme" },
   "hero.scroll": { en: "Scroll", es: "Desliza" },
 
   // Home
@@ -98,10 +98,10 @@ const UI = {
 
   // Contact
   "contact.eyebrow": { en: "Contact", es: "Contacto" },
-  "contact.title": { en: "Let's talk", es: "Hablemos" },
+  "contact.title": { en: "Get in touch", es: "Escríbeme" },
   "contact.intro": {
     en: "Open to collaborations in communication, public relations, brand strategy, content and events. Drop me a line and I'll get back to you.",
-    es: "Abierta a colaboraciones en comunicación, relaciones públicas, estrategia de marca, contenidos y eventos. Escríbeme y te respondo.",
+    es: "Abierta a colaboraciones en comunicación, relaciones públicas, estrategia de marca, contenidos y eventos. Cuéntame qué tienes en mente y te respondo.",
   },
   "contact.email": { en: "Email", es: "Email" },
   "contact.linkedin": { en: "LinkedIn", es: "LinkedIn" },
@@ -115,8 +115,8 @@ const UI = {
   "notFound.text": { en: "The page you're looking for doesn't exist.", es: "La página que buscas no existe." },
   "notFound.home": { en: "Return home", es: "Volver al inicio" },
   "meta.title": {
-    en: "Maroa González Rosdevall — Advertising, Public Relations & Communication",
-    es: "Maroa González Rosdevall — Publicidad, Relaciones Públicas y Comunicación",
+    en: "Maroa González Rosdevall — Communication Strategist",
+    es: "Maroa González Rosdevall — Estratega de comunicación",
   },
 } as const;
 

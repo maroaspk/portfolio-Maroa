@@ -46,13 +46,13 @@ export const profile = {
   /** Short initials shown in the fixed header. */
   initials: "M.G.R.",
   tagline: {
-    en: "Advertising · Public Relations · Communication",
-    es: "Publicidad · Relaciones Públicas · Comunicación",
+    en: "Communication Strategist · Content, Influencers, PR & Events",
+    es: "Estratega de comunicación · Contenido, influencers, PR y eventos",
   } as Localized,
   /** One short line under the tagline in the hero. Keep it brief. */
   heroLine: {
-    en: "Strategy, content and brands with intent.",
-    es: "Estrategia, contenido y marcas con criterio.",
+    en: "I like ideas that make it out of the deck and into real life.",
+    es: "Me gustan las ideas que salen del PowerPoint y acaban pasando de verdad.",
   } as Localized,
 
   /** Portrait for the About page (file in /public/media). Set to undefined to show a placeholder. */
