@@ -7,7 +7,7 @@ import { asset } from "@/lib/assets";
 import { useI18n } from "@/lib/i18n";
 
 const Contact = () => {
-  const { t } = useI18n();
+  const { t, L } = useI18n();
   return (
     <PageLayout>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-16 md:gap-24">
@@ -21,7 +21,7 @@ const Contact = () => {
           </p>
           {profile.cv && (
             <div className="mt-8">
-              <PillLink href={asset(profile.cv)} external size="sm">
+              <PillLink href={asset(L(profile.cv))} external size="sm">
                 {t("about.downloadCv")}
               </PillLink>
             </div>

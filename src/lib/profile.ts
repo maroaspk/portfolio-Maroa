@@ -49,28 +49,31 @@ export const profile = {
   initials: "M.G.R.",
   tagline: {
     en: "Communication Strategist · Content, Influencer Marketing, PR & Events",
-    es: "Estratega de comunicación · Contenido, marketing de influencers, RRPP y eventos",
+    es: "Communication Strategist · Contenidos, influencer marketing, RRPP y eventos",
   } as Localized,
   /** One short line under the tagline in the hero. Keep it brief. */
   heroLine: {
     en: "I love turning a good insight into an idea people actually care about.",
-    es: "Me encanta convertir un buen insight en una idea que a la gente le importe de verdad.",
+    es: "Me encanta convertir un buen insight en una idea que a la gente le importe.",
   } as Localized,
 
   /** Portrait for the About page (file in /public/media). Set to undefined to show a placeholder. */
   portrait: "/media/about.jpg",
-  /** Downloadable CV (file in /public/media). Set to undefined to hide the links. */
-  cv: "/media/CV-Maroa-Gonzalez-Rosdevall.pdf",
+  /** Downloadable CV, one per language (files in /public/media). Set to undefined to hide the links. */
+  cv: {
+    en: "/media/CV-Maroa-Gonzalez-Rosdevall-EN.pdf",
+    es: "/media/CV-Maroa-Gonzalez-Rosdevall-ES.pdf",
+  } as Localized | undefined,
   location: "Barcelona",
 
   intro: [
     {
       en: "I'm an Advertising and PR graduate from Barcelona. I bridge strategy and creativity: I love turning a good insight into an idea people actually care about.",
-      es: "Soy graduada en Publicidad y Relaciones Públicas, de Barcelona. Uno estrategia y creatividad: me encanta convertir un buen insight en una idea que a la gente le importe de verdad.",
+      es: "Soy graduada en Publicidad y Relaciones Públicas, de Barcelona. Uno estrategia y creatividad: me encanta convertir un buen insight en una idea que a la gente le importe.",
     },
     {
       en: "I got to do that at enyo.co, an international marketing agency, first at the Warsaw HQ and then in the newly opened Barcelona office. We were a team of four, so everyone did a bit of everything. I worked on strategy, content and creative ideas for client accounts and pitches in wellness, beauty, FMCG and culture.",
-      es: "Lo he podido hacer en enyo.co, una agencia internacional de marketing, primero en la sede de Varsovia y después en la oficina recién abierta de Barcelona. Éramos un equipo de cuatro, así que todos hacíamos un poco de todo. Trabajé en estrategia, contenido e ideas creativas para cuentas y propuestas de wellness, beauty, gran consumo y cultura.",
+      es: "Lo he podido hacer en enyo.co, una agencia internacional de marketing, primero en la sede de Varsovia y después en la oficina recién abierta de Barcelona. Éramos un equipo de cuatro, así que todos hacíamos un poco de todo. Trabajé en estrategia, contenido e ideas creativas para cuentas y propuestas de wellness, beauty, FMCG y cultura.",
     },
   ] as Localized[],
 
@@ -83,12 +86,12 @@ export const profile = {
       period: { en: "Aug 2025 — May 2026", es: "Ago 2025 — May 2026" },
       description: {
         en: "Based in the newly opened Spanish office, I worked closely with a small team across communication strategy, content creation and client management, on accounts and pitches in wellness, beauty, FMCG and culture.",
-        es: "En la oficina recién abierta en España, trabajé codo con codo con un equipo pequeño en estrategia de comunicación, creación de contenido y gestión de clientes, en cuentas y propuestas de wellness, beauty, gran consumo y cultura.",
+        es: "En la nueva oficina de España, trabajé con un equipo pequeño en estrategia de comunicación, creación de contenidos y trato con cliente, en cuentas y propuestas de wellness, beauty, FMCG y cultura.",
       },
       highlights: [
         {
           en: "Acted as Project Lead for a wellness brand, coordinating deliverables, timings, KPIs and client communication.",
-          es: "Project Lead de una marca de wellness: coordinación de entregables, plazos, KPIs y comunicación con el cliente.",
+          es: "Project Lead de una marca de wellness: coordinación de entregas, plazos, KPIs y comunicación con el cliente.",
         },
         {
           en: "Supported end-to-end communication projects, including social media management, content strategy, copywriting and campaign execution.",
@@ -96,11 +99,11 @@ export const profile = {
         },
         {
           en: "Worked with the team on a marketing plan proposal for a major cultural institution, contributing the creative concept, copy and most of the activation ideas.",
-          es: "Trabajo en equipo en una propuesta de plan de marketing para una gran institución cultural, con el concepto creativo, los copys y la mayoría de las ideas de activación como aportación mía.",
+          es: "Trabajo en equipo en una propuesta de plan de marketing para una gran institución cultural, con el concepto creativo, los copys y la mayoría de ideas de activación.",
         },
         {
           en: "Email marketing (Klaviyo, Zoho Campaigns), webinars, lead generation (Zoho CRM) and visual content with Canva.",
-          es: "Email marketing (Klaviyo, Zoho Campaigns), webinars, generación de leads (Zoho CRM) y contenido visual con Canva.",
+          es: "Email marketing (Klaviyo y Zoho Campaigns), webinars, generación de leads (Zoho CRM) y contenido visual con Canva.",
         },
       ],
     },
@@ -116,11 +119,11 @@ export const profile = {
       highlights: [
         {
           en: "Contributed to influencer seeding, trend research on TikTok, copywriting and strategic briefs.",
-          es: "Colaboración en seeding con influencers, investigación de tendencias en TikTok, copywriting y briefings estratégicos.",
+          es: "Colaboración en seeding con influencers, tendencias en TikTok, copywriting y briefs estratégicos.",
         },
         {
           en: "Developed a strategy, creative and advocacy proposal for an FMCG brand, based on a real client brief, to win back younger audiences, and presented it to the team.",
-          es: "Propuesta de estrategia, creatividad y advocacy para una marca de gran consumo, a partir de un briefing real de cliente, para recuperar al público joven, presentada al equipo.",
+          es: "Propuesta de estrategia, creatividad y advocacy para una marca de FMCG, con briefing real, para recuperar al público joven. Presentada al equipo.",
         },
       ],
     },
@@ -130,16 +133,16 @@ export const profile = {
       period: { en: "Jul 2026 — Present", es: "Jul 2026 — Actualidad" },
       description: {
         en: "Organisation, protocol and running of official Cambridge and IELTS exams.",
-        es: "Organización, protocolo y desarrollo de exámenes oficiales de Cambridge e IELTS.",
+        es: "Organización, protocolo y desarrollo de exámenes oficiales (Cambridge, IELTS).",
       },
     },
     {
       role: { en: "Event Staff", es: "Staff de eventos" },
       company: "UIC Barcelona",
-      period: { en: "Sep 2022 — May 2026", es: "Sep 2022 — May 2026" },
+      period: { en: "Sep 2022 — Jun 2026", es: "Sep 2022 — Jun 2026" },
       description: {
         en: "Support staff for the organisation and running of the university's events.",
-        es: "Staff de soporte en la organización y desarrollo de los eventos de la universidad.",
+        es: "Apoyo en la organización y el desarrollo de eventos de la universidad.",
       },
     },
     {

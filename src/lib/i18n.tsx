@@ -102,7 +102,7 @@ const UI = {
   "contact.title": { en: "Get in touch", es: "Escríbeme" },
   "contact.intro": {
     en: "I'm looking for my next role in communication, brand partnerships or influencer marketing. Tell me what you have in mind and I'll get back to you.",
-    es: "Busco mi próximo puesto en comunicación, brand partnerships o marketing de influencers. Cuéntame qué tienes en mente y te respondo.",
+    es: "Busco mi próximo puesto en comunicación, brand partnerships o influencer marketing. Cuéntame qué tienes en mente y te respondo.",
   },
   "contact.email": { en: "Email", es: "Email" },
   "contact.linkedin": { en: "LinkedIn", es: "LinkedIn" },
@@ -117,7 +117,7 @@ const UI = {
   "notFound.home": { en: "Return home", es: "Volver al inicio" },
   "meta.title": {
     en: "Maroa González Rosdevall — Communication Strategist",
-    es: "Maroa González Rosdevall — Estratega de comunicación",
+    es: "Maroa González Rosdevall — Communication Strategist",
   },
 } as const;
 

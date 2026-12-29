@@ -3,7 +3,7 @@
 ## Open
 - [ ] Add a date / scan for the Cambridge C1 Advanced certificate in `src/lib/certificates.ts`.
 - [ ] Optional: convert `public/projects/tinder-radio-ad.wav` (7 MB) to MP3 to speed up loading.
-- [ ] Keep `public/media/CV-Maroa-Gonzalez-Rosdevall.pdf` in sync with the latest CV.
+- [ ] Keep `public/media/CV-Maroa-Gonzalez-Rosdevall-EN.pdf` and `-ES.pdf` in sync with the latest CV.
 
 ## Done
 - [x] Published at https://maroaspk.github.io/portfolio-Maroa/ from https://github.com/maroaspk/portfolio-Maroa (deploys on every push to main).

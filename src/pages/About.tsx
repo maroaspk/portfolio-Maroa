@@ -123,7 +123,7 @@ const About = () => {
             </a>
             {profile.cv && (
               <div className="mt-8">
-                <PillLink href={asset(profile.cv)} external>
+                <PillLink href={asset(L(profile.cv))} external>
                   {t("about.downloadCv")}
                 </PillLink>
               </div>
@@ -209,7 +209,7 @@ const About = () => {
             </Link>
             {profile.cv && (
               <a
-                href={asset(profile.cv)}
+                href={asset(L(profile.cv))}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="underline hover:opacity-70 transition-opacity"
